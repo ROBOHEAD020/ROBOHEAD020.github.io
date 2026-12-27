@@ -9,6 +9,20 @@
   <link rel="icon" href="assets/robo-avatar.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <script src="universe.js" defer></script>
+  <style>
+    /* Projects 区 —— 只作用于 .projects-chapter，不碰你原有样式 */
+    .projects-chapter { --projects-heading-size: 1rem; }
+    .projects-chapter h2 { margin: 0 0 .15rem; font-size: var(--projects-heading-size); line-height: 1.2; }
+    .projects-chapter h2 > span { font-weight: 400; opacity: .55; margin-left: .4rem; }
+    .projects-chapter .project-list { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: 1rem; }
+    .projects-chapter .project-list > li { border-top: 1px solid rgba(255,255,255,.16); padding-top: .75rem; }
+    .projects-chapter .project-name { display: block; font-size: .95rem; letter-spacing: .01em; }
+    .projects-chapter .project-note { display: block; opacity: .62; font-size: .8rem; line-height: 1.55; margin: .3rem 0 .55rem; }
+    .projects-chapter .project-links { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .8rem; }
+    .projects-chapter .project-links a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.32); padding-bottom: 1px; }
+    .projects-chapter .project-links a:hover,
+    .projects-chapter .project-links a:focus-visible { border-bottom-color: currentColor; }
+  </style>
 </head>
 <body>
   <canvas id="universe" aria-hidden="true"></canvas>
@@ -39,6 +53,20 @@
         <section class="chapter interests-chapter" aria-labelledby="interests-heading">
           <h2 id="interests-heading"><button data-scene="interest" aria-pressed="false">Interests <span>兴趣</span><span class="section-arrow" aria-hidden="true">↗</span></button></h2>
           <p>尝试新事物<span class="interest-dot" aria-hidden="true">·</span>保持好奇</p>
+        </section>
+        <section class="chapter projects-chapter" aria-labelledby="projects-heading">
+          <h2 id="projects-heading">Projects <span>项目</span></h2>
+          <ul class="project-list">
+            <li>
+              <span class="project-name">Typing Smith · 打字铁匠</span>
+              <span class="project-note">把英文打字练习锻成剑：节奏与准确率决定剑型，打错会损伤。纯前端，无依赖，离线可跑。</span>
+              <span class="project-links">
+                <a href="https://github.com/ROBOHEAD020/typing_app">源码 ↗</a>
+                <a href="https://robohead020.github.io/typing_app/">在线 Demo ↗</a>
+              </span>
+            </li>
+            <!-- 团队项目那条等你确认后补在这里 -->
+          </ul>
         </section>
       </div>
       <p class="personal-note">在浩瀚之中，做一个有温度的小小存在。</p>
