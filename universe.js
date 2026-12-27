@@ -163,7 +163,7 @@
     dpr = Math.min(devicePixelRatio || 1, 1.75);
     canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    count = mobile ? 2800 : 5400;
+    count = mobile ? 0 : 5400;
     const rect = document.querySelector('main').getBoundingClientRect();
     const cx = mobile ? w * .5 : w * .755;
     const cy = mobile ? Math.min(h - 150, rect.bottom - 180) : h * .47;
