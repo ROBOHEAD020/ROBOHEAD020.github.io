@@ -9,21 +9,35 @@
   <link rel="icon" href="assets/robo-avatar.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <script src="universe.js" defer></script>
-  <style>
-    /* Projects 区 —— 只作用于 .projects-chapter，不碰你原有样式 */
-    .projects-chapter { --projects-heading-size: 1rem; }
-    .projects-chapter h2 { margin: 0 0 .15rem; font-size: var(--projects-heading-size); line-height: 1.2; }
-    .projects-chapter h2 > span { font-weight: 400; opacity: .55; margin-left: .4rem; }
-    .projects-chapter .project-list { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: 1rem; }
-    .projects-chapter .project-list > li { border-top: 1px solid rgba(255,255,255,.16); padding-top: .75rem; }
-    .projects-chapter .project-name { display: block; font-size: .95rem; letter-spacing: .01em; }
-    .projects-chapter .project-note { display: block; opacity: .62; font-size: .8rem; line-height: 1.55; margin: .3rem 0 .55rem; }
-    .projects-chapter .project-links { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .8rem; }
-    .projects-chapter .project-links a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.32); padding-bottom: 1px; }
-    .projects-chapter .project-links a:hover,
-    .projects-chapter .project-links a:focus-visible { border-bottom-color: currentColor; }
-  </style>
-</head>
+         <section class="chapter projects-chapter" aria-labelledby="projects-heading">
+          <h2 id="projects-heading">Projects <span>项目</span></h2>
+          <ul class="project-list">
+            <li>
+              <span class="project-name">Typing Smith · 打字铁匠</span>
+              <span class="project-note">把英文打字练习锻成剑：节奏与准确率决定剑型，打错会损伤。纯前端，无依赖，离线可跑。</span>
+              <span class="project-links">
+                <a href="https://github.com/ROBOHEAD020/typing_app">源码 ↗</a>
+                <a href="https://robohead020.github.io/typing_app/">在线 Demo ↗</a>
+              </span>
+            </li>
+            <li>
+              <span class="project-name">Milk Frog Park · 奶蛙乐园（小组）</span>
+              <span class="project-note">第一人称恐怖收集游戏：24 片奶片、奶蛙追逐、意识值与「被抓」判定。我负责奶蛙音效设计，以及「被抓」时音频播放逻辑的重写。</span>
+              <span class="project-links">
+                <a href="https://gbu-gec019f.github.io/milk-frog-park/">小组发布 ↗</a>
+                <a href="https://github.com/GBU-GEC019F/milk-frog-park">组源码 ↗</a>
+              </span>
+            </li>
+            <li>
+              <span class="project-name">Silicon Civilization · 硅基文明（小组）</span>
+              <span class="project-note">多 AI 扮演各国决策者，围绕核污水处理方案进行投票博弈；成果为研究报告与可复现的重放工作台。我参与推进主体实验、完成 AILab 简报，并参与最终路演。发布提交 7e5e79f。</span>
+              <span class="project-links">
+                <a href="https://github.com/GBU-GEC019F/silicon-civilization/blob/main/docs/research-report.pdf">研究报告 ↗</a>
+                <a href="https://github.com/GBU-GEC019F/silicon-civilization">组源码 ↗</a>
+              </span>
+            </li>
+          </ul>
+        </section>
 <body>
   <canvas id="universe" aria-hidden="true"></canvas>
   <div class="vignette" aria-hidden="true"></div>
